@@ -1,6 +1,8 @@
 databases:
   - name: wa2027-planner-db
     plan: free
+    domains:
+      - wa2027.mygreenonline.com
     databaseName: wa2027_planner_db
     user: wa2027_planner_db_user
 
@@ -9,6 +11,8 @@ services:
     name: wa2027-planner
     runtime: node
     plan: free
+    domains:
+      - wa2027.mygreenonline.com
     buildCommand: npm ci && npm run build
     startCommand: npm start
     healthCheckPath: /
