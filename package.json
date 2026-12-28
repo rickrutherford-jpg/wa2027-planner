@@ -1,0 +1,29 @@
+{
+  "name": "wa-golden-year-planner",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1 --port 3000",
+    "build": "next build",
+    "migrate": "node scripts/migrate.mjs",
+    "start": "node scripts/migrate.mjs && next start --hostname 0.0.0.0",
+    "test": "tsx --test tests/tax.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "next": "^16.5.3",
+    "pg": "^8.23.1",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "@types/pg": "^8.23.1"
+  }
+}
