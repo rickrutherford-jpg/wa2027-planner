@@ -1,8 +1,6 @@
 databases:
   - name: wa2027-planner-db
     plan: free
-    domains:
-      - wa2027.mygreenonline.com
     databaseName: wa2027_planner_db
     user: wa2027_planner_db_user
 
